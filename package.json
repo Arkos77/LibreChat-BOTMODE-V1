@@ -244,7 +244,7 @@
     },
     "test-exclude": "^8.0.0",
     "js-yaml": "^4.2.0",
-    "ws": "^8.21.0",
+    "ws": "^8.23.2",
     "@opentelemetry/core": "^2.9.0",
     "@opentelemetry/propagator-jaeger": "^2.10.0",
     "protobufjs": "^7.6.5",
