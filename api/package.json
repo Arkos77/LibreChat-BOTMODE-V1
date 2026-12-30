@@ -126,7 +126,7 @@
     "re2js": "^2.8.7",
     "sanitize-html": "^2.17.7",
     "sharp": "^0.35.3",
-    "ua-parser-js": "^1.0.36",
+    "ua-parser-js": "^1.0.42",
     "undici": "^7.29.0",
     "winston": "^3.11.0",
     "winston-daily-rotate-file": "^5.0.0",
